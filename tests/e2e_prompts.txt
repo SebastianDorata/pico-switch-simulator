@@ -1,0 +1,9 @@
+delay 0
+color off
+plug 1
+Acme
+Widget 9000
+plug 2
+
+
+hosts
